@@ -1,0 +1,195 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About",
+    "reservations": "Reservations",
+    "contact": "Contact",
+    "bookTable": "Book a Table",
+    "lang": "FR"
+  },
+  "home": {
+    "heroTagline": "Where Singapore Meets Geneva",
+    "heroSub": "Fine dining at the confluence of two worlds",
+    "heroCta": "Reserve Your Table",
+    "heroMenuCta": "Explore the Menu",
+    "storyTitle": "A Journey Between Two Worlds",
+    "storyBody": "Born in the hawker lanes of Singapore and refined in the kitchens of Lyon and Paris, Chef Wei Lin brings the soul of Southeast Asia to the heart of Geneva. SingFu is not a fusion — it is a conversation between two culinary philosophies, separated by continents, united by the pursuit of the extraordinary.",
+    "storyCta": "Our Story",
+    "featuredTitle": "From the Kitchen",
+    "featuredSub": "A selection of seasonal signatures",
+    "pressTitle": "As Seen In",
+    "hoursTitle": "Join Us",
+    "lunchLabel": "Lunch",
+    "dinnerLabel": "Dinner",
+    "lunchHours": "Tuesday – Saturday · 12:00–14:00",
+    "dinnerHours": "Tuesday – Saturday · 19:00–22:30",
+    "closedNote": "Closed Sunday & Monday",
+    "reserveCta": "Make a Reservation"
+  },
+  "menu": {
+    "pageTitle": "The Menu",
+    "pageSub": "Seasonal compositions, crafted daily",
+    "tabTasting": "Tasting Menu",
+    "tabAlaCarte": "À la Carte",
+    "tastingIntro": "An immersive journey through Singapore's culinary heritage, reinterpreted through the precision of French technique. Our tasting menus evolve with the seasons.",
+    "journey": "Journey",
+    "journeyDesc": "4 courses",
+    "discovery": "Discovery",
+    "discoveryDesc": "6 courses",
+    "experience": "Experience",
+    "experienceDesc": "8 courses",
+    "winePairingLabel": "Wine Pairing",
+    "winePairingDesc": "Curated selection of European and New World wines, chosen to complement each course",
+    "winePairingNote": "Available for Journey / Discovery / Experience",
+    "dietaryNote": "Please inform us of any dietary requirements or allergies when booking. We are happy to accommodate vegetarian and gluten-free menus.",
+    "startersLabel": "Starters",
+    "mainsLabel": "Main Courses",
+    "dessertsLabel": "Desserts",
+    "dishes": {
+      "laksa": {
+        "name": "Laksa Velouté",
+        "desc": "Coconut-lemongrass bisque, tiger prawn, kaffir lime foam"
+      },
+      "chilliCrab": {
+        "name": "Chilli Crab & Sourdough Toast",
+        "desc": "Sri Lankan crab, tomato-chilli sauce, grilled sourdough, salted egg yolk"
+      },
+      "charSiuFoie": {
+        "name": "Char Siu Foie Gras",
+        "desc": "Five-spice glazed foie gras, brioche, pickled daikon, chrysanthemum"
+      },
+      "tofu": {
+        "name": "Cold Silken Tofu, Dashi & Oscietra Caviar",
+        "desc": "House-set tofu, bonito dashi jelly, Oscietra caviar, sesame oil"
+      },
+      "chicken": {
+        "name": "Hainanese Chicken, Rice & Three Sauces",
+        "desc": "Poached free-range chicken, fragrant rice, ginger scallion, chilli, dark soy"
+      },
+      "rendang": {
+        "name": "Rendang Wagyu Rib",
+        "desc": "72-hour Wagyu short rib, caramelised rendang, compressed cucumber, turmeric emulsion"
+      },
+      "lobster": {
+        "name": "Black Pepper Lobster",
+        "desc": "Brittany blue lobster, Sarawak black pepper sauce, brioche, microherbs"
+      },
+      "laksa_risotto": {
+        "name": "Laksa Risotto",
+        "desc": "Carnaroli rice, laksa leaf, cockles, prawn oil, coconut cream"
+      },
+      "pandan": {
+        "name": "Pandan Soufflé",
+        "desc": "Warm pandan soufflé, coconut ice cream, palm sugar caramel"
+      },
+      "pavlova": {
+        "name": "Coconut Pavlova",
+        "desc": "Burnt coconut meringue, mango, passionfruit, lychee sorbet, pandan gel"
+      },
+      "kaya": {
+        "name": "Kaya Toast Ice Cream Sandwich",
+        "desc": "Pandan kaya, salted egg yolk ice cream, brioche tuile, dark soy caramel"
+      }
+    }
+  },
+  "about": {
+    "pageTitle": "Our Story",
+    "pageSub": "Singapore · Geneva",
+    "chefTitle": "Chef Wei Lin",
+    "chefRole": "Chef & Founder",
+    "chefBio1": "Wei Lin grew up between the hawker centres of Tiong Bahru and the spice markets of Geylang, where food was never merely sustenance — it was identity, community, ceremony. At sixteen, she left Singapore for Lyon to apprentice under Bernard Laporte, and later spent years in the kitchens of Paris, Copenhagen, and Tokyo.",
+    "chefBio2": "In 2019, she brought this accumulated world to Geneva, opening SingFu in the city she had come to call home. Her cooking refuses the label of fusion. Instead, she speaks of dialogue — a conversation between the tropical abundance of Southeast Asia and the disciplined elegance of European technique.",
+    "conceptTitle": "The Concept",
+    "conceptBody": "SingFu — 幸福, happiness — is a restaurant built on contradiction: the ordered and the wild, the precise and the intuitive, the familiar and the utterly new. Every plate is a negotiation between two culinary traditions, and every guest is invited into that conversation.",
+    "philosophyTitle": "Philosophy",
+    "philosophyItems": [
+      {
+        "title": "Seasonality",
+        "body": "Our menu changes with the seasons. We work with Swiss and French producers to source the finest local ingredients, balanced with premium imports from Southeast Asia."
+      },
+      {
+        "title": "Integrity",
+        "body": "We believe in transparency — in our sourcing, our technique, and our hospitality. Every dish tells a true story."
+      },
+      {
+        "title": "Craft",
+        "body": "From house-made sambal fermented for three weeks to tofu set each morning, every element is made in-house with intention and care."
+      }
+    ],
+    "awardsTitle": "Recognition"
+  },
+  "reservations": {
+    "pageTitle": "Reservations",
+    "pageSub": "We look forward to welcoming you",
+    "introText": "SingFu accommodates up to 40 guests per service. We recommend booking at least one week in advance, and two to three weeks for weekend dining.",
+    "bookViaCta": "Book via OpenTable",
+    "orText": "or contact us directly",
+    "privateDiningTitle": "Private Dining",
+    "privateDiningBody": "Our private dining room seats up to 14 guests and can be configured for business dinners, celebrations, or exclusive tasting events with personalised menus. Please contact us for availability and bespoke menus.",
+    "privateDiningCta": "Enquire about Private Dining",
+    "policyTitle": "Booking Policy",
+    "policyItems": [
+      "A credit card is required to secure your reservation.",
+      "Cancellations must be made at least 48 hours in advance.",
+      "For parties of 6 or more, a CHF 50 per person deposit is required.",
+      "We hold tables for 15 minutes past the reservation time."
+    ],
+    "formName": "Full Name",
+    "formEmail": "Email",
+    "formPhone": "Phone",
+    "formDate": "Preferred Date",
+    "formTime": "Preferred Time",
+    "formGuests": "Guests",
+    "formOccasion": "Special Occasion",
+    "formNotes": "Dietary Requirements or Notes",
+    "formSubmit": "Request Reservation",
+    "formDisclaimer": "Submitting this form sends a request — we will confirm within 24 hours by email.",
+    "formSuccess": "Reservation Request Received",
+    "formSuccessMsg": "Thank you, {name}. We've received your request for {guests} guests on {date} at {time}. A confirmation will be sent to {email} shortly.",
+    "occasions": {
+      "none": "None",
+      "birthday": "Birthday",
+      "anniversary": "Anniversary",
+      "business": "Business Dinner",
+      "celebration": "Celebration",
+      "other": "Other"
+    }
+  },
+  "contact": {
+    "pageTitle": "Find Us",
+    "pageSub": "Geneva, Switzerland",
+    "addressTitle": "Address",
+    "address1": "15 Rue du Rhône",
+    "address2": "1204 Geneva, Switzerland",
+    "hoursTitle": "Opening Hours",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "lunchHours": "Tue – Sat · 12:00 – 14:00",
+    "dinnerHours": "Tue – Sat · 19:00 – 22:30",
+    "closedNote": "Closed Sunday & Monday",
+    "contactTitle": "Get in Touch",
+    "phone": "+41 22 555 0188",
+    "email": "hello@singfu.ch",
+    "eventsEmail": "events@singfu.ch",
+    "eventsLabel": "Private events",
+    "pressEmail": "press@singfu.ch",
+    "pressLabel": "Press & media",
+    "transportTitle": "Getting Here",
+    "transportItems": [
+      "3 min walk from Bel-Air tram stop (Lines 12, 14, 17)",
+      "10 min walk from Geneva Cornavin station",
+      "Parking available at Parking du Mont-Blanc"
+    ],
+    "mapPlaceholder": "View on Google Maps"
+  },
+  "footer": {
+    "tagline": "Fine dining at the confluence of two worlds.",
+    "copyright": "© {year} SingFu Restaurant. All rights reserved.",
+    "madeIn": "Made with care in Geneva.",
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms"
+    }
+  }
+}

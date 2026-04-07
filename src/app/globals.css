@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream:     #FDF8F0;
+  --color-burgundy:  #8B2635;
+  --color-burgundy-dark: #6B1D28;
+  --color-gold:      #C9943A;
+  --color-gold-light: #E0B86A;
+  --color-chocolate: #2C1810;
+  --color-chocolate-light: #4A2E20;
+  --color-muted:     #8A7060;
+
+  --font-serif: var(--font-playfair);
+  --font-sans:  var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: #FDF8F0;
+  color: #2C1810;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+::selection {
+  background: #8B2635;
+  color: #FDF8F0;
+}
+
+/* Smooth underline for links */
+.link-hover {
+  position: relative;
+  display: inline-block;
+}
+.link-hover::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+.link-hover:hover::after {
+  width: 100%;
+}

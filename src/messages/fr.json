@@ -1,0 +1,195 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "menu": "Menu",
+    "about": "À propos",
+    "reservations": "Réservations",
+    "contact": "Contact",
+    "bookTable": "Réserver une table",
+    "lang": "EN"
+  },
+  "home": {
+    "heroTagline": "Là où Singapour rencontre Genève",
+    "heroSub": "Gastronomie à la confluence de deux mondes",
+    "heroCta": "Réserver votre table",
+    "heroMenuCta": "Explorer le menu",
+    "storyTitle": "Un voyage entre deux mondes",
+    "storyBody": "Né dans les ruelles animées des hawker centres de Singapour et affiné dans les cuisines de Lyon et Paris, le Chef Wei Lin apporte l'âme de l'Asie du Sud-Est au cœur de Genève. SingFu n'est pas une fusion — c'est un dialogue entre deux philosophies culinaires, séparées par des continents, unies par la quête de l'extraordinaire.",
+    "storyCta": "Notre histoire",
+    "featuredTitle": "De notre cuisine",
+    "featuredSub": "Une sélection de signatures de saison",
+    "pressTitle": "Presse",
+    "hoursTitle": "Nous rejoindre",
+    "lunchLabel": "Déjeuner",
+    "dinnerLabel": "Dîner",
+    "lunchHours": "Mardi – Samedi · 12h00–14h00",
+    "dinnerHours": "Mardi – Samedi · 19h00–22h30",
+    "closedNote": "Fermé dimanche et lundi",
+    "reserveCta": "Faire une réservation"
+  },
+  "menu": {
+    "pageTitle": "Le Menu",
+    "pageSub": "Compositions de saison, préparées chaque jour",
+    "tabTasting": "Menu dégustation",
+    "tabAlaCarte": "À la carte",
+    "tastingIntro": "Un voyage immersif à travers le patrimoine culinaire de Singapour, réinterprété avec la précision de la technique française. Nos menus dégustation évoluent au fil des saisons.",
+    "journey": "Voyage",
+    "journeyDesc": "4 plats",
+    "discovery": "Découverte",
+    "discoveryDesc": "6 plats",
+    "experience": "Expérience",
+    "experienceDesc": "8 plats",
+    "winePairingLabel": "Accord mets et vins",
+    "winePairingDesc": "Sélection de vins européens et du Nouveau Monde, choisis pour accompagner chaque plat",
+    "winePairingNote": "Disponible pour Voyage / Découverte / Expérience",
+    "dietaryNote": "Merci de nous informer de toute allergie ou restriction alimentaire lors de la réservation. Nous proposons volontiers des menus végétariens et sans gluten.",
+    "startersLabel": "Entrées",
+    "mainsLabel": "Plats principaux",
+    "dessertsLabel": "Desserts",
+    "dishes": {
+      "laksa": {
+        "name": "Velouté de Laksa",
+        "desc": "Bisque coco-citronnelle, crevette tigrée, écume de kaffir"
+      },
+      "chilliCrab": {
+        "name": "Crabe Chilli & Toast de Levain",
+        "desc": "Crabe du Sri Lanka, sauce tomate-piment, levain grillé, jaune d'œuf salé"
+      },
+      "charSiuFoie": {
+        "name": "Foie Gras au Char Siu",
+        "desc": "Foie gras glacé aux cinq épices, brioche, daikon mariné, chrysanthème"
+      },
+      "tofu": {
+        "name": "Tofu Soyeux Froid, Dashi & Caviar Osciètre",
+        "desc": "Tofu maison, gelée de dashi au bonito, caviar Osciètre, huile de sésame"
+      },
+      "chicken": {
+        "name": "Poulet Hainanese, Riz & Trois Sauces",
+        "desc": "Poulet fermier poché, riz parfumé, gingembre-ciboulette, piment, soja"
+      },
+      "rendang": {
+        "name": "Côte de Wagyu Rendang",
+        "desc": "Côte courte Wagyu 72 heures, rendang caramélisé, concombre compressé, émulsion de curcuma"
+      },
+      "lobster": {
+        "name": "Homard au Poivre Noir",
+        "desc": "Homard bleu de Bretagne, sauce poivre noir de Sarawak, brioche, microherbes"
+      },
+      "laksa_risotto": {
+        "name": "Risotto Laksa",
+        "desc": "Riz Carnaroli, feuille de laksa, coques, huile de crevette, crème de noix de coco"
+      },
+      "pandan": {
+        "name": "Soufflé au Pandan",
+        "desc": "Soufflé chaud au pandan, glace à la noix de coco, caramel au sucre de palme"
+      },
+      "pavlova": {
+        "name": "Pavlova à la Noix de Coco",
+        "desc": "Meringue noix de coco brûlée, mangue, fruit de la passion, sorbet litchi, gel pandan"
+      },
+      "kaya": {
+        "name": "Sandwich Glacé Kaya Toast",
+        "desc": "Kaya pandan, glace au jaune d'œuf salé, tuile de brioche, caramel de soja"
+      }
+    }
+  },
+  "about": {
+    "pageTitle": "Notre histoire",
+    "pageSub": "Singapour · Genève",
+    "chefTitle": "Chef Wei Lin",
+    "chefRole": "Cheffe & Fondatrice",
+    "chefBio1": "Wei Lin a grandi entre les hawker centres de Tiong Bahru et les marchés d'épices de Geylang, où la nourriture n'était jamais simple subsistance — c'était identité, communauté, cérémonie. À seize ans, elle quitte Singapour pour Lyon afin de se former sous Bernard Laporte, puis passe des années dans les cuisines de Paris, Copenhague et Tokyo.",
+    "chefBio2": "En 2019, elle apporte ce monde accumulé à Genève, ouvrant SingFu dans la ville qu'elle a appris à appeler chez elle. Sa cuisine refuse l'étiquette de fusion. Elle parle plutôt de dialogue — une conversation entre l'abondance tropicale de l'Asie du Sud-Est et l'élégance disciplinée de la technique européenne.",
+    "conceptTitle": "Le concept",
+    "conceptBody": "SingFu — 幸福, le bonheur — est un restaurant construit sur la contradiction : l'ordonné et le sauvage, le précis et l'intuitif, le familier et l'entièrement nouveau. Chaque assiette est une négociation entre deux traditions culinaires, et chaque convive est invité dans cette conversation.",
+    "philosophyTitle": "Philosophie",
+    "philosophyItems": [
+      {
+        "title": "Saisonnalité",
+        "body": "Notre menu évolue avec les saisons. Nous travaillons avec des producteurs suisses et français pour s'approvisionner en ingrédients locaux d'exception, équilibrés par des importations premium d'Asie du Sud-Est."
+      },
+      {
+        "title": "Intégrité",
+        "body": "Nous croyons en la transparence — dans notre approvisionnement, notre technique et notre hospitalité. Chaque plat raconte une histoire vraie."
+      },
+      {
+        "title": "Artisanat",
+        "body": "Du sambal maison fermenté trois semaines au tofu préparé chaque matin, chaque élément est fait en interne avec soin et intention."
+      }
+    ],
+    "awardsTitle": "Distinctions"
+  },
+  "reservations": {
+    "pageTitle": "Réservations",
+    "pageSub": "Nous nous réjouissons de vous accueillir",
+    "introText": "SingFu accueille jusqu'à 40 convives par service. Nous recommandons de réserver au moins une semaine à l'avance, et deux à trois semaines pour les dîners du week-end.",
+    "bookViaCta": "Réserver via OpenTable",
+    "orText": "ou contactez-nous directement",
+    "privateDiningTitle": "Salle privée",
+    "privateDiningBody": "Notre salle privée accueille jusqu'à 14 convives et peut être configurée pour des dîners d'affaires, célébrations ou événements de dégustation exclusifs avec menus personnalisés. Veuillez nous contacter pour les disponibilités.",
+    "privateDiningCta": "Renseignements salle privée",
+    "policyTitle": "Politique de réservation",
+    "policyItems": [
+      "Une carte de crédit est requise pour garantir votre réservation.",
+      "Les annulations doivent être effectuées au moins 48 heures à l'avance.",
+      "Pour les groupes de 6 personnes ou plus, un dépôt de CHF 50 par personne est requis.",
+      "Nous conservons les tables 15 minutes après l'heure de réservation."
+    ],
+    "formName": "Nom complet",
+    "formEmail": "Email",
+    "formPhone": "Téléphone",
+    "formDate": "Date souhaitée",
+    "formTime": "Heure souhaitée",
+    "formGuests": "Convives",
+    "formOccasion": "Occasion spéciale",
+    "formNotes": "Régimes alimentaires ou remarques",
+    "formSubmit": "Demander une réservation",
+    "formDisclaimer": "Ce formulaire envoie une demande — nous confirmons sous 24 heures par email.",
+    "formSuccess": "Demande de réservation reçue",
+    "formSuccessMsg": "Merci, {name}. Nous avons reçu votre demande pour {guests} convives le {date} à {time}. Une confirmation sera envoyée à {email} sous peu.",
+    "occasions": {
+      "none": "Aucune",
+      "birthday": "Anniversaire",
+      "anniversary": "Anniversaire de mariage",
+      "business": "Dîner d'affaires",
+      "celebration": "Célébration",
+      "other": "Autre"
+    }
+  },
+  "contact": {
+    "pageTitle": "Nous trouver",
+    "pageSub": "Genève, Suisse",
+    "addressTitle": "Adresse",
+    "address1": "15 Rue du Rhône",
+    "address2": "1204 Genève, Suisse",
+    "hoursTitle": "Horaires d'ouverture",
+    "lunch": "Déjeuner",
+    "dinner": "Dîner",
+    "lunchHours": "Mar – Sam · 12h00 – 14h00",
+    "dinnerHours": "Mar – Sam · 19h00 – 22h30",
+    "closedNote": "Fermé dimanche et lundi",
+    "contactTitle": "Nous contacter",
+    "phone": "+41 22 555 0188",
+    "email": "hello@singfu.ch",
+    "eventsEmail": "events@singfu.ch",
+    "eventsLabel": "Événements privés",
+    "pressEmail": "press@singfu.ch",
+    "pressLabel": "Presse & médias",
+    "transportTitle": "Comment nous rejoindre",
+    "transportItems": [
+      "3 min à pied de l'arrêt de tram Bel-Air (lignes 12, 14, 17)",
+      "10 min à pied de la gare de Genève Cornavin",
+      "Parking disponible au Parking du Mont-Blanc"
+    ],
+    "mapPlaceholder": "Voir sur Google Maps"
+  },
+  "footer": {
+    "tagline": "Gastronomie à la confluence de deux mondes.",
+    "copyright": "© {year} Restaurant SingFu. Tous droits réservés.",
+    "madeIn": "Fait avec soin à Genève.",
+    "links": {
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions"
+    }
+  }
+}
