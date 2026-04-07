@@ -1,8 +1,10 @@
 import { useTranslations } from 'next-intl';
 import { getTranslations } from 'next-intl/server';
 import Link from 'next/link';
+import Image from 'next/image';
 import type { Metadata } from 'next';
 import { FadeUp, FadeIn, StaggerChildren, StaggerItem } from '@/components/Reveal';
+import { IMAGES, img } from '@/lib/images';
 
 export async function generateMetadata({
   params,
@@ -11,57 +13,63 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'home' });
-  return {
-    title: `SingFu — ${t('heroTagline')}`,
-  };
+  return { title: `SingFu — ${t('heroTagline')}` };
 }
 
-const FEATURED_DISHES = [
+const FEATURED = [
   {
-    key: 'charSiuFoie',
-    image: null,
+    key:   'charSiuFoie' as const,
     price: 'CHF 45',
+    src:   IMAGES.darkPlate,
+    tag:   'Signature',
   },
   {
-    key: 'rendang',
-    image: null,
+    key:   'rendang' as const,
     price: 'CHF 88',
+    src:   IMAGES.rendang,
+    tag:   "Chef's Choice",
   },
   {
-    key: 'pandan',
-    image: null,
-    price: 'CHF 22',
+    key:   'dimSum' as const,
+    price: 'CHF 18–28',
+    src:   IMAGES.dimSum,
+    tag:   'Weekend',
   },
 ] as const;
 
 const PRESS = [
-  { outlet: 'Le Temps', quote: '★★★★★ — Une révélation gastronomique à Genève' },
-  { outlet: 'GaultMillau', quote: '17 / 20 — Audacity and refinement in perfect measure' },
-  { outlet: 'Condé Nast Traveller', quote: "One of Europe's most exciting new restaurants" },
+  { outlet: 'Le Temps',            quote: '★★★★★ — Une révélation gastronomique à Genève' },
+  { outlet: 'GaultMillau',         quote: '17 / 20 — Audacity and refinement in perfect measure' },
+  { outlet: 'Condé Nast Traveller',quote: "One of Europe's most exciting new restaurants" },
 ];
 
 export default function HomePage() {
-  const t = useTranslations('home');
+  const t  = useTranslations('home');
   const tm = useTranslations('menu');
 
   return (
     <>
-      {/* ─── Hero ──────────────────────────────────────────────────────── */}
-      <section className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden bg-[#2C1810]">
-        {/* Layered texture */}
+      {/* ── Hero ─────────────────────────────────────────────────────────── */}
+      <section className="relative h-screen min-h-[640px] flex items-center justify-center overflow-hidden">
+        {/* Background photo */}
+        <Image
+          src={img(IMAGES.restaurantInterior, { w: 1920, h: 1080 })}
+          alt="SingFu dining room"
+          fill
+          priority
+          className="object-cover object-center"
+          sizes="100vw"
+        />
+        {/* Layered overlays */}
+        <div className="absolute inset-0 bg-[#2C1810]/70" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_50%,transparent_30%,#1A0A04_100%)]" />
         <div
-          className="absolute inset-0 opacity-[0.06]"
+          className="absolute inset-0 opacity-[0.04]"
           style={{
-            backgroundImage: `repeating-linear-gradient(
-              -45deg, #C9943A 0, #C9943A 1px, transparent 0, transparent 50%
-            )`,
+            backgroundImage: `repeating-linear-gradient(-45deg,#C9943A 0,#C9943A 1px,transparent 0,transparent 50%)`,
             backgroundSize: '20px 20px',
           }}
         />
-        {/* Radial vignette */}
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_50%,transparent_40%,#1A0A04_100%)]" />
-        {/* Gold glow */}
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_40%_at_50%_50%,#8B263520_0%,transparent_70%)]" />
 
         <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
           <FadeIn delay={0.1}>
@@ -97,15 +105,37 @@ export default function HomePage() {
           </FadeUp>
         </div>
 
-        {/* Scroll indicator */}
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3">
           <div className="w-px h-12 bg-gradient-to-b from-transparent to-white/30 animate-pulse" />
         </div>
       </section>
 
-      {/* ─── Story ─────────────────────────────────────────────────────── */}
+      {/* ── Geneva Location Strip ─────────────────────────────────────────── */}
+      <section className="relative h-[380px] overflow-hidden">
+        <Image
+          src={img(IMAGES.genevaWaterfront, { w: 1920, h: 600 })}
+          alt="Geneva lakeside"
+          fill
+          className="object-cover object-center"
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 bg-[#2C1810]/55" />
+        <FadeUp className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 z-10">
+          <p className="text-[#C9943A] text-xs tracking-[0.45em] uppercase mb-4">
+            15 Rue du Rhône
+          </p>
+          <h2 className="font-serif text-white text-4xl sm:text-5xl mb-3">
+            Geneva, Switzerland
+          </h2>
+          <p className="text-white/60 text-sm tracking-widest">
+            In the heart of the city, steps from the lake
+          </p>
+        </FadeUp>
+      </section>
+
+      {/* ── Story ─────────────────────────────────────────────────────────── */}
       <section className="py-28 px-6">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <FadeUp>
             <p className="text-[#C9943A] text-xs tracking-[0.35em] uppercase mb-5">SingFu</p>
             <h2 className="font-serif text-4xl sm:text-5xl text-[#2C1810] leading-snug mb-8">
@@ -123,54 +153,56 @@ export default function HomePage() {
             </Link>
           </FadeUp>
 
-          {/* Stats */}
-          <StaggerChildren className="grid grid-cols-2 gap-5">
-            {[
-              { n: '5+', l: 'Years in Geneva' },
-              { n: '幸福', l: 'Happiness, crafted daily' },
-              { n: '17', l: 'GaultMillau points' },
-              { n: '2', l: 'Worlds, one kitchen' },
-            ].map(({ n, l }) => (
-              <StaggerItem key={l}>
-                <div className="border border-[#C9943A]/20 p-8 text-center hover:border-[#C9943A]/50 transition-colors">
-                  <p className="font-serif text-3xl sm:text-4xl text-[#8B2635] mb-2">{n}</p>
-                  <p className="text-[10px] text-[#8A7060] tracking-widest uppercase leading-relaxed">{l}</p>
-                </div>
-              </StaggerItem>
-            ))}
-          </StaggerChildren>
+          {/* Chef image */}
+          <FadeIn delay={0.15}>
+            <div className="relative aspect-[4/5] overflow-hidden">
+              <Image
+                src={img(IMAGES.chefPlating, { w: 900, h: 1100 })}
+                alt="Chef Wei Lin at work"
+                fill
+                className="object-cover object-center"
+                sizes="(max-width:1024px) 100vw, 50vw"
+              />
+              <div className="absolute bottom-0 inset-x-0 h-1/3 bg-gradient-to-t from-[#2C1810]/60 to-transparent" />
+              <div className="absolute bottom-6 left-6 right-6">
+                <p className="text-[#C9943A] text-xs tracking-widest uppercase mb-1">Chef & Founder</p>
+                <p className="font-serif text-white text-xl">Chef Wei Lin</p>
+              </div>
+            </div>
+          </FadeIn>
         </div>
       </section>
 
-      {/* ─── Divider ───────────────────────────────────────────────────── */}
-      <div className="max-w-7xl mx-auto px-10">
-        <div className="h-px bg-[#C9943A]/15" />
-      </div>
-
-      {/* ─── Featured Dishes ───────────────────────────────────────────── */}
-      <section className="py-28 px-6">
+      {/* ── Featured Dishes ───────────────────────────────────────────────── */}
+      <section className="py-24 px-6 bg-[#2C1810]">
         <div className="max-w-7xl mx-auto">
           <FadeUp className="text-center mb-16">
             <p className="text-[#C9943A] text-xs tracking-[0.35em] uppercase mb-3">{t('featuredSub')}</p>
-            <h2 className="font-serif text-4xl sm:text-5xl text-[#2C1810]">{t('featuredTitle')}</h2>
+            <h2 className="font-serif text-4xl sm:text-5xl text-white">{t('featuredTitle')}</h2>
           </FadeUp>
 
-          <StaggerChildren className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {FEATURED_DISHES.map(({ key, price }) => (
+          <StaggerChildren className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {FEATURED.map(({ key, price, src, tag }) => (
               <StaggerItem key={key}>
                 <div className="group cursor-pointer">
-                  {/* Image placeholder */}
-                  <div className="aspect-[4/5] bg-[#2C1810] mb-6 overflow-hidden relative">
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <span className="font-serif text-6xl text-[#C9943A]/20">幸</span>
-                    </div>
-                    <div className="absolute inset-0 bg-[#8B2635]/0 group-hover:bg-[#8B2635]/10 transition-colors duration-500" />
+                  <div className="relative aspect-[4/5] overflow-hidden mb-5">
+                    <Image
+                      src={img(src, { w: 800, h: 1000 })}
+                      alt={tm(`dishes.${key}.name`)}
+                      fill
+                      className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                      sizes="(max-width:768px) 100vw, 33vw"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#2C1810]/80 via-transparent to-transparent" />
+                    <span className="absolute top-4 left-4 px-2.5 py-1 bg-[#8B2635] text-white text-[10px] tracking-widest uppercase">
+                      {tag}
+                    </span>
+                    <p className="absolute bottom-4 right-4 text-[#C9943A] font-serif text-xl">{price}</p>
                   </div>
-                  <p className="text-[10px] tracking-[0.3em] uppercase text-[#C9943A] mb-2">{price}</p>
-                  <h3 className="font-serif text-xl text-[#2C1810] mb-2 group-hover:text-[#8B2635] transition-colors">
+                  <h3 className="font-serif text-white text-xl mb-2 group-hover:text-[#C9943A] transition-colors">
                     {tm(`dishes.${key}.name`)}
                   </h3>
-                  <p className="text-sm text-[#8A7060] leading-relaxed">
+                  <p className="text-white/50 text-sm leading-relaxed">
                     {tm(`dishes.${key}.desc`)}
                   </p>
                 </div>
@@ -181,7 +213,7 @@ export default function HomePage() {
           <FadeUp delay={0.2} className="text-center mt-14">
             <Link
               href="menu"
-              className="inline-block px-8 py-4 border border-[#2C1810] text-[#2C1810] text-xs tracking-[0.25em] uppercase hover:bg-[#2C1810] hover:text-white transition-colors"
+              className="inline-block px-8 py-4 border border-[#C9943A]/40 text-[#C9943A] text-xs tracking-[0.25em] uppercase hover:bg-[#C9943A] hover:text-[#2C1810] transition-colors"
             >
               {t('heroMenuCta')}
             </Link>
@@ -189,7 +221,46 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ─── Hours Banner ──────────────────────────────────────────────── */}
+      {/* ── Geneva Dual-Image Banner ──────────────────────────────────────── */}
+      <section className="grid grid-cols-1 md:grid-cols-2">
+        {/* Left: Swiss Alps */}
+        <div className="relative h-[420px] overflow-hidden group">
+          <Image
+            src={img(IMAGES.swissAlps, { w: 960, h: 840 })}
+            alt="Swiss Alps — Geneva region"
+            fill
+            className="object-cover object-center transition-transform duration-1000 group-hover:scale-105"
+            sizes="(max-width:768px) 100vw, 50vw"
+          />
+          <div className="absolute inset-0 bg-[#2C1810]/40" />
+          <div className="absolute inset-0 flex flex-col justify-end p-10">
+            <p className="text-[#C9943A] text-xs tracking-[0.35em] uppercase mb-2">The Setting</p>
+            <p className="font-serif text-white text-2xl leading-snug">
+              At the foot of<br />the Alps
+            </p>
+          </div>
+        </div>
+
+        {/* Right: Waterfront terrace */}
+        <div className="relative h-[420px] overflow-hidden group">
+          <Image
+            src={img(IMAGES.waterfrontTerrace, { w: 960, h: 840 })}
+            alt="Lakeside terrace dining, Geneva"
+            fill
+            className="object-cover object-center transition-transform duration-1000 group-hover:scale-105"
+            sizes="(max-width:768px) 100vw, 50vw"
+          />
+          <div className="absolute inset-0 bg-[#2C1810]/40" />
+          <div className="absolute inset-0 flex flex-col justify-end p-10">
+            <p className="text-[#C9943A] text-xs tracking-[0.35em] uppercase mb-2">The Experience</p>
+            <p className="font-serif text-white text-2xl leading-snug">
+              Dining where<br />East meets lake
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Hours Banner ──────────────────────────────────────────────────── */}
       <section className="bg-[#8B2635] py-20 px-6">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10 text-white">
           <FadeUp>
@@ -220,7 +291,25 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ─── Press ─────────────────────────────────────────────────────── */}
+      {/* ── Dining Table Full-Width Image ─────────────────────────────────── */}
+      <section className="relative h-[500px] overflow-hidden">
+        <Image
+          src={img(IMAGES.diningTable, { w: 1920, h: 800 })}
+          alt="Fine dining at SingFu"
+          fill
+          className="object-cover object-center"
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 bg-[#2C1810]/50" />
+        <FadeUp className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 z-10">
+          <p className="font-serif text-white text-4xl sm:text-5xl mb-6 max-w-2xl leading-snug">
+            "Every plate is a negotiation<br className="hidden sm:block" /> between two worlds."
+          </p>
+          <p className="text-[#C9943A] text-xs tracking-[0.35em] uppercase">— Chef Wei Lin</p>
+        </FadeUp>
+      </section>
+
+      {/* ── Press ─────────────────────────────────────────────────────────── */}
       <section className="py-24 px-6 bg-[#FDF8F0]">
         <div className="max-w-7xl mx-auto">
           <FadeUp className="text-center mb-14">
